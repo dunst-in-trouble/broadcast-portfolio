@@ -111,7 +111,7 @@ td a{font-weight:600;color:light-dark(#1240a8,#8fb4ff);white-space:nowrap}
   <div class="wrap two">
     <div>
       <h2>Show rundown</h2>
-      <p class="sub">Seven full broadcasts across three competitions, newest first. I was Director, TD and observer on all of them.</p>
+      <p class="sub">Nine full broadcasts across three competitions, including both UCEI Invitational championship finals, newest first. I was Director, TD and observer on all of them.</p>
       <div class="scroll">
         <table class="stack">
           <thead><tr><th>Date</th><th>Event</th><th>Match</th><th>Game</th><th>Watch</th></tr></thead>
@@ -141,7 +141,7 @@ td a{font-weight:600;color:light-dark(#1240a8,#8fb4ff);white-space:nowrap}
 <section class="band more">
   <div class="wrap">
     <h2>Everything else I do</h2>
-    <p class="sub">Beyond the seven shows above, across UC San Diego Esports and the Triton Esports Centers.</p>
+    <p class="sub">Beyond the nine shows above, across UC San Diego Esports and the Triton Esports Centers.</p>
     <div class="cols">
       <div class="panel"><h3>On air and in game</h3><ul class="jobs">
         <li><div><b>Casting</b><span>Cast live LoL and VALORANT matches.</span></div></li>
@@ -177,19 +177,22 @@ td a{font-weight:600;color:light-dark(#1240a8,#8fb4ff);white-space:nowrap}
 <script>
 {
   const shows=[
-    {d:"Nov 16, 2026",ev:"2026 UCEI Invitational presented by Xfinity",rd:"VALORANT Qualifiers, Upper Round",a:"Berkeley",b:"Los Angeles",g:"VALORANT",len:"2:42:54",id:"VVUyD-5u4Bs",feat:true},
+    {d:"Nov 16, 2026",ev:"2026 UCEI Invitational presented by Xfinity",rd:"VALORANT Qualifiers, Upper Round",a:"Berkeley",b:"Los Angeles",g:"VALORANT",len:"2:42:54",id:"VVUyD-5u4Bs"},
     {d:"Nov 2026",ev:"2026 UCEI Invitational presented by Xfinity",rd:"League Qualifiers",a:"UCEI",b:"League Qualifier",g:"League of Legends",len:"2:16:28",id:"nvMXqYaVG38",single:true},
     {d:"Fall 2026",ev:"Aztec Gaming Fall Games",rd:"Online Qualifier, Round 3, Bo3",a:"UCSD",b:"UC Davis",g:"VALORANT",len:"",id:"e6BtXdD_5lE"},
     {d:"Nov 1, 2026",ev:"Aztec Gaming Fall Games",rd:"Online Qualifier, Round 2, Bo3",a:"UCSD",b:"CSU Long Beach",g:"League of Legends",len:"",id:"8LqF94-3LFY"},
     {d:"Apr 25, 2026",ev:"Collegiate Valorant National Championship",rd:"Lower Round 3, Bo3",a:"UCSD Gold",b:"SJSU",g:"VALORANT",len:"",id:"l6NON7Zwtw8"},
     {d:"Apr 20, 2026",ev:"Collegiate Valorant National Championship",rd:"Lower Round 2",a:"UCSD Gold",b:"Cal Poly Pomona",g:"VALORANT",len:"",id:"P2OHGPbGO5E"},
-    {d:"Apr 2026",ev:"Collegiate Valorant National Championship",rd:"Upper Round 1",a:"UCSD Gold",b:"St. Thomas",g:"VALORANT",len:"1:37:06",id:"_Vl3ahRSJls"}
+    {d:"Apr 2026",ev:"Collegiate Valorant National Championship",rd:"Upper Round 1",a:"UCSD Gold",b:"St. Thomas",g:"VALORANT",len:"1:37:06",id:"_Vl3ahRSJls"},
+    {d:"Jan 25, 2026",ev:"2026 UCEI Invitational presented by Xfinity",rd:"League of Legends Championships",a:"UCEI",b:"LoL Championships",g:"League of Legends",len:"Finals",id:"_RviiO-6nHo",single:true},
+    {d:"Jan 24, 2026",ev:"2026 UCEI Invitational presented by Xfinity",rd:"VALORANT Championships",a:"UCEI",b:"VALORANT Championships",g:"VALORANT",len:"Finals",id:"y8f6Z25y5DI",single:true,feat:true}
   ];
+  const wallOrder=[...shows].sort((x,y)=>(y.feat?1:0)-(x.feat?1:0));
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const url=id=>"https://youtu.be/"+encodeURIComponent(id);
   const short=g=>g==="VALORANT"?"VAL":"LoL";
   const match=s=>s.single?esc(s.b):esc(s.a)+" vs "+esc(s.b);
-  document.getElementById("wall").innerHTML=shows.map((s,i)=>`
+  document.getElementById("wall").innerHTML=wallOrder.map((s,i)=>`
     <a class="tile ${s.g==="VALORANT"?"t-val":"t-lol"}${s.feat?" feat":""}" href="${url(s.id)}" aria-label="Watch ${esc(s.ev)}, ${match(s)}">
       ${i===0?'<span class="tally"></span>':""}
       <div class="hd"><span>${i===0?"PGM":"IN "+(i+1)} · ${short(s.g)}</span><span>${esc(s.len||s.d)}</span></div>
