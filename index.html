@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Dunstan Leogo: Director, Technical Director and Observer for live collegiate League of Legends and VALORANT broadcasts at UC San Diego Esports.">
+<title>Dunstan Leogo Broadcast Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a portfolio a broadcast hiring manager scans in 30 seconds
+   IDEA a director's multiview wall plus the show rundown
+   PICTURE a 7-tile multiview, each tile a program feed with scorebug, tally light and runtime
+   COLOUR UCSD navy ground in the hero, gold tally accent, red live tally, white paper below
+   TYPE Barlow Condensed 800 (broadcast lower-third lettering) + Barlow
+   LAYOUT laptop: title + role strip on top, multiview full width beneath, rundown and crew role below; phone: title, multiview in 1 col, rundown stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1220);--ink:light-dark(#0f1b2d,#e8edf5);--mute:light-dark(#4a5568,#a3afc2);--line:light-dark(#dde3ec,#25324a);--navy:#182b49;--navy2:#0f1d33;--gold:#ffcd00;--live:#e5262d;--panel:light-dark(#f3f6fa,#121c2f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--navy);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,52px))}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 40px;align-items:end}
+h1{font:800 clamp(36px,5.4vw,58px)/1.02 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
+.role{font:600 clamp(18px,2vw,22px)/1.3 "Barlow Condensed",sans-serif;color:var(--gold);margin:8px 0 0}
+.lede{color:#d5deeb;max-width:62ch;margin:14px 0 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(8em,1fr));gap:2px;background:#2b4268;border:2px solid #2b4268}
+.stat{background:var(--navy2);padding:12px 14px}
+.stat b{display:block;font:800 34px/1 "Barlow Condensed",sans-serif;color:#fff;white-space:nowrap}
+.stat span{font-size:13px;color:#b8c5d8}
+.wall{margin-top:28px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;background:#050a14;padding:6px;border-radius:6px}
+.tile{position:relative;display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:16/9;padding:10px 12px;text-decoration:none;color:#fff;border:2px solid #22324d;border-radius:3px;overflow:hidden;transition:border-color .15s}
+.tile:hover,.tile:focus-visible{border-color:var(--gold);outline:none}
+.tile.feat{grid-column:span 2;grid-row:span 2}
+.tile::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 22px,rgba(255,255,255,.035) 22px 24px);pointer-events:none}
+.t-val{background:linear-gradient(140deg,#1f3a63,#0c1628 70%)}
+.t-lol{background:linear-gradient(140deg,#14454f,#0b1a24 70%)}
+.tally{position:absolute;top:0;left:0;right:0;height:4px;background:var(--live)}
+.tile .hd{display:flex;justify-content:space-between;gap:8px;font:700 12px/1.2 "Barlow Condensed",sans-serif;letter-spacing:.02em;position:relative}
+.tile .hd span:last-child{color:#c9d4e4}
+.bug{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0;font:800 clamp(13px,1.4vw,17px)/1 "Barlow Condensed",sans-serif;max-width:92%}
+.feat .bug{font-size:clamp(17px,2.4vw,30px)}
+.bug i{font-style:normal;background:var(--gold);color:var(--navy);padding:5px 7px}
+.bug em{font-style:normal;background:#fff;color:var(--navy);padding:5px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile .ft{position:relative;font-size:12px;line-height:1.25;color:#dbe3ef}
+.feat .ft{font-size:15px}
+.tile .ft b{display:block;font:700 13px/1.2 "Barlow Condensed",sans-serif;color:#fff}
+.feat .ft b{font-size:18px}
+.walllab{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:#b8c5d8;margin-top:10px}
+h2{font:800 clamp(26px,3vw,34px)/1.1 "Barlow Condensed",sans-serif;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 20px;max-width:70ch}
+.two{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:40px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;font-size:13px;color:var(--mute);border-bottom:2px solid var(--ink);padding:8px 10px 8px 0}
+td{border-bottom:1px solid var(--line);padding:11px 10px 11px 0;vertical-align:top}
+td.d{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mute)}
+td.g{white-space:nowrap}
+.chip{display:inline-block;font:700 12px/1 "Barlow Condensed",sans-serif;padding:4px 7px;border-radius:2px;color:#fff}
+.chip.v{background:#1f3a63}.chip.l{background:#14606e}
+td a{font-weight:600;color:light-dark(#1240a8,#8fb4ff);white-space:nowrap}
+.panel{background:var(--panel);border:1px solid var(--line);padding:20px 22px;border-radius:4px}
+.panel h3{font:800 22px/1.1 "Barlow Condensed",sans-serif;margin:0 0 12px}
+.jobs{list-style:none;padding:0;margin:0}
+.jobs li{display:grid;grid-template-columns:10px minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.jobs li:last-child{border-bottom:0}
+.jobs li::before{content:"";width:10px;height:10px;margin-top:7px;background:var(--live);border-radius:50%}
+.jobs b{display:block}
+.jobs span{color:var(--mute);font-size:15px}
+.lean{margin-top:16px;border-left:4px solid var(--gold);padding:4px 0 4px 14px;font-size:15px}
+.foot{border-top:1px solid var(--line)}
+.more{padding-top:0}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.kit{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.kit li{background:var(--bg);border:1px solid var(--line);padding:5px 10px;border-radius:3px;font-size:14px;font-weight:500}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+.links{display:flex;flex-wrap:wrap;gap:10px 28px;font-weight:600}
+.links a{color:light-dark(#1240a8,#8fb4ff)}
+.small{font-size:13px;color:var(--mute);margin-top:12px}
+@media(max-width:900px){.top,.two{grid-template-columns:minmax(0,1fr)}.wall{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.wall{grid-template-columns:minmax(0,1fr)}.tile.feat{grid-column:auto;grid-row:auto}.feat .bug{font-size:20px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);font-size:13px;text-align:left}}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}}
+</style>
+</head>
+<body>
+
+<section class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Dunstan Leogo<br>Broadcast Portfolio</h1>
+        <p class="role">Director, Technical Director and Observer, UC San Diego Esports</p>
+        <p class="lede">Live collegiate League of Legends and VALORANT broadcasts. On every show I directed, ran the vMix switcher, observed in the in-game spectator client, and handled replays, audio, lighting and graphics myself.</p>
+      </div>
+      <div class="stats" aria-label="Summary">
+        <div class="stat"><b>150+ hrs</b><span>live esports produced</span></div>
+        <div class="stat"><b>2,500+</b><span>unique viewers</span></div>
+        <div class="stat"><b>30</b><span>crew directed</span></div>
+        <div class="stat"><b>LoL · VAL</b><span>both Riot titles</span></div>
+      </div>
+    </div>
+
+    <div class="wall" id="wall" aria-label="Featured broadcasts, click a feed to watch"></div>
+    <div class="walllab"><span>Click any feed to watch the full VOD on YouTube.</span><span>Live on Twitch at twitch.tv/ucsdesports</span></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2>Show rundown</h2>
+      <p class="sub">Seven full broadcasts across three competitions, newest first. I was Director, TD and observer on all of them.</p>
+      <div class="scroll">
+        <table class="stack">
+          <thead><tr><th>Date</th><th>Event</th><th>Match</th><th>Game</th><th>Watch</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </div>
+    <aside>
+      <div class="panel">
+        <h3>What I ran on every show</h3>
+        <ul class="jobs">
+          <li><div><b>Observing</b><span>Ran the in-game spectator camera in LoL and VALORANT, following the action and catching key plays for replay.</span></div></li>
+          <li><div><b>Directing</b><span>Called the show and kept segments, breaks and match coverage on time.</span></div></li>
+          <li><div><b>Technical direction</b><span>vMix switching with layered scenes, triggers and shortcuts. OBS on some shows.</span></div></li>
+          <li><div><b>Instant replay</b><span>Captured and rolled back key fights and clutch rounds live.</span></div></li>
+          <li><div><b>Audio</b><span>Caster and room mix, VDO.Ninja remote audio routing.</span></div></li>
+          <li><div><b>Lighting</b><span>Lit the Triton Esports Center stage and room cameras.</span></div></li>
+          <li><div><b>Graphics</b><span>Scorebugs, tickers, holding screens and sponsor reads.</span></div></li>
+        </ul>
+        <p class="lean">These were lean student productions. We built every show with the equipment, staff and budget we were given, and delivered broadcast-quality streams with it.</p>
+        <p class="lean">Plenty went wrong live: dropped signals, audio problems, stream and hardware failures. We fixed what we could without stopping the show, and kept the broadcast going for viewers and the teams playing.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="band more">
+  <div class="wrap">
+    <h2>Everything else I do</h2>
+    <p class="sub">Beyond the seven shows above, across UC San Diego Esports and the Triton Esports Centers.</p>
+    <div class="cols">
+      <div class="panel"><h3>On air and in game</h3><ul class="jobs">
+        <li><div><b>Casting</b><span>Cast live LoL and VALORANT matches.</span></div></li>
+        <li><div><b>Spectator overlays</b><span>Ran in-game overlays with Bluebottle (LoL) and ValoSpectra (VALORANT).</span></div></li>
+        <li><div><b>Broadcast graphics</b><span>Built and ran graphics in GT Title Designer and vMix.</span></div></li>
+      </ul></div>
+      <div class="panel"><h3>Running the operation</h3><ul class="jobs">
+        <li><div><b>Crew lead</b><span>Directed a crew of 30 broadcasters and operators, fixing signal, audio and stream failures live.</span></div></li>
+        <li><div><b>UCEI statewide broadcasts</b><span>Produced in-person and remote shows across all 9 undergraduate UC campuses under an Xfinity sponsorship.</span></div></li>
+        <li><div><b>Sponsors</b><span>Worked with UC San Diego Recreation, Newegg, Turtle Beach and MSI.</span></div></li>
+        <li><div><b>Venue</b><span>Ran shows across the Triton Esports Centers' booths, stages and dvLED video wall for live in-person crowds.</span></div></li>
+      </ul></div>
+      <div class="panel"><h3>Toolkit</h3><ul class="kit">
+        <li>vMix: layers, triggers, shortcuts, replays</li><li>OBS</li><li>GT Title Designer</li><li>Bluebottle</li><li>ValoSpectra</li><li>VDO.Ninja</li><li>Voicemeeter</li><li>Stream Deck and Elgato</li><li>dvLED video wall</li><li>LoL and VALORANT spectator clients</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band foot">
+  <div class="wrap">
+    <h2>Find the shows</h2>
+    <div class="links">
+      <a href="https://twitch.tv/ucsdesports">Twitch: twitch.tv/ucsdesports</a>
+      <a href="https://www.linkedin.com/in/dunstan-joseph-leogo">LinkedIn: dunstan-joseph-leogo</a>
+      <span>Email: dleogo@ucsd.edu</span>
+      <a href="Dunstan_Leogo_Broadcast_Portfolio.pdf">Download as PDF</a>
+    </div>
+    <p class="small">UCSD VODs are on the UCSD Esports Vods YouTube channel. UCEI shows are on the University of California Esports Initiative channel. Sponsor integrations on these shows: Xfinity, Newegg, Turtle Beach, UC San Diego Recreation.</p>
+  </div>
+</section>
+
+<script>
+{
+  const shows=[
+    {d:"Nov 16, 2026",ev:"2026 UCEI Invitational presented by Xfinity",rd:"VALORANT Qualifiers, Upper Round",a:"Berkeley",b:"Los Angeles",g:"VALORANT",len:"2:42:54",id:"VVUyD-5u4Bs",feat:true},
+    {d:"Nov 2026",ev:"2026 UCEI Invitational presented by Xfinity",rd:"League Qualifiers",a:"UCEI",b:"League Qualifier",g:"League of Legends",len:"2:16:28",id:"nvMXqYaVG38",single:true},
+    {d:"Fall 2026",ev:"Aztec Gaming Fall Games",rd:"Online Qualifier, Round 3, Bo3",a:"UCSD",b:"UC Davis",g:"VALORANT",len:"",id:"e6BtXdD_5lE"},
+    {d:"Nov 1, 2026",ev:"Aztec Gaming Fall Games",rd:"Online Qualifier, Round 2, Bo3",a:"UCSD",b:"CSU Long Beach",g:"League of Legends",len:"",id:"8LqF94-3LFY"},
+    {d:"Apr 25, 2026",ev:"Collegiate Valorant National Championship",rd:"Lower Round 3, Bo3",a:"UCSD Gold",b:"SJSU",g:"VALORANT",len:"",id:"l6NON7Zwtw8"},
+    {d:"Apr 20, 2026",ev:"Collegiate Valorant National Championship",rd:"Lower Round 2",a:"UCSD Gold",b:"Cal Poly Pomona",g:"VALORANT",len:"",id:"P2OHGPbGO5E"},
+    {d:"Apr 2026",ev:"Collegiate Valorant National Championship",rd:"Upper Round 1",a:"UCSD Gold",b:"St. Thomas",g:"VALORANT",len:"1:37:06",id:"_Vl3ahRSJls"}
+  ];
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const url=id=>"https://youtu.be/"+encodeURIComponent(id);
+  const short=g=>g==="VALORANT"?"VAL":"LoL";
+  const match=s=>s.single?esc(s.b):esc(s.a)+" vs "+esc(s.b);
+  document.getElementById("wall").innerHTML=shows.map((s,i)=>`
+    <a class="tile ${s.g==="VALORANT"?"t-val":"t-lol"}${s.feat?" feat":""}" href="${url(s.id)}" aria-label="Watch ${esc(s.ev)}, ${match(s)}">
+      ${i===0?'<span class="tally"></span>':""}
+      <div class="hd"><span>${i===0?"PGM":"IN "+(i+1)} · ${short(s.g)}</span><span>${esc(s.len||s.d)}</span></div>
+      <div class="bug"><i>${short(s.g)}</i><em>${match(s)}</em></div>
+      <div class="ft"><b>${esc(s.ev)}</b>${esc(s.rd)}</div>
+    </a>`).join("");
+  document.getElementById("rows").innerHTML=shows.map(s=>`
+    <tr>
+      <td class="d" data-l="Date">${esc(s.d)}</td>
+      <td data-l="Event">${esc(s.ev)}<br><span style="color:var(--mute);font-size:14px">${esc(s.rd)}</span></td>
+      <td data-l="Match">${match(s)}</td>
+      <td class="g" data-l="Game"><span class="chip ${s.g==="VALORANT"?"v":"l"}">${esc(s.g==="VALORANT"?"VALORANT":"LoL")}</span></td>
+      <td data-l="Watch"><a href="${url(s.id)}">Watch VOD</a></td>
+    </tr>`).join("");
+}
+</script>
+</body>
+</html>
